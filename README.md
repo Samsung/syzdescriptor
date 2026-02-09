@@ -1,7 +1,7 @@
 # syzdescriptor: syzkaller syscall and structure description generator for Linux
 `syzdescriptor` generates syzkaller descriptions by analyzing the code of a compiled
 kernel. It uses [FTDB](https://github.com/Samsung/CAS) for means of
-easy static analysis.  
+easy static analysis.
 
 It allows the user to generate accurate and fuzzing-ready syzkaller descriptions
 for a given kernel build.
@@ -35,11 +35,8 @@ Replace stub comments with actual `open()` syscalls (does in place replacement s
 $ syzdescriptor vmlinux_db.img --replace -o stub_configs/ --filter-permissions --foka foka_v2.json
 ```
 
-# Contact
-  * Main maintainer: [michal.lach@samsung.com](mailto:michal.lach@samsung.com)
-
 # Authors
-  * Michał Lach (`<michal.lach@samsung.com>`)
+  * Michał Lach
 
 # Credits
   * Mateusz Mańko (Author of original, clang-based `syzdescriptor`)
